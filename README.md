@@ -1,7 +1,3 @@
-<p align="right">
-  <a href="https://nhyo.github.io/nhyo/#gh-light-mode-only"><img src="moon.svg" width="36" height="36" alt="Open night view"></a><a href="https://nhyo.github.io/nhyo/#gh-dark-mode-only"><img src="sun.svg" width="36" height="36" alt="Open day view"></a>
-</p>
-
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-night.png">
@@ -19,6 +15,8 @@
 I’m interested in **human–AI collaboration** and **machine learning**.
 
 How can people and AI work together more efficiently? What might a fundamentally different model architecture look like?
+
+Try both light and dark modes <a href="https://nhyo.github.io/nhyo/#gh-light-mode-only" aria-label="Try dark mode">here</a><a href="https://nhyo.github.io/nhyo/#gh-dark-mode-only" aria-label="Try light mode">here</a>.
 
 Feel free to leave me a public note in [GitHub Discussions](https://github.com/nhyo/nhyo/discussions).
 
