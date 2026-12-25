@@ -37,8 +37,11 @@ aside { padding-top: 4px; }
 h1 { font-size: 24px; margin: 16px 0 0; }
 section { padding: 24px; border: 1px solid var(--line); border-radius: 8px; }
 header { display: flex; align-items: center; gap: 8px; font: 12px Consolas,monospace; margin-bottom: 13px; }
+.cover { position: relative; container-type: inline-size; margin-bottom: 16px; }
 button {
-  margin-left: auto;
+  position: absolute;
+  top: 8px;
+  right: 8px;
   padding: 0;
   width: 36px;
   height: 36px;
@@ -47,11 +50,15 @@ button {
   background: var(--icon) center / contain no-repeat;
   cursor: pointer;
 }
-button:hover, button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+button:focus-visible { outline: 2px solid var(--link); outline-offset: 1px; }
+@media (hover: hover) { button:hover { filter: brightness(.95); } }
+@container (max-width: 560px) {
+  button { top: 0; right: 0; background-size: min(8cqw, 28px); background-position: right 2px top 2px; }
+}
 article { display: flow-root; overflow-wrap: anywhere; }
 article a { color: var(--link); }
 article img { display: block; height: auto; }
-.banner { width: 100%; margin-bottom: 16px; }
+.banner { width: 100%; }
 .sticker { width: 25%; float: right; margin-left: 20px; }
 h3,h4 { margin: 24px 0 16px; font-weight: 600; line-height: 1.25; }
 h3 { font-size: 1.25em; }

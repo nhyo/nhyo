@@ -26,13 +26,15 @@
     <header>
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M8 4 Q6 1 1 2 V13 Q6 12 8 14 Q10 12 15 13 V2 Q10 1 8 4 V14"/></svg>
       <a href="https://github.com/nhyo">nhyo</a> / <a href="https://github.com/nhyo/nhyo">README.md</a>
-      <button type="button" id="theme" aria-label="Switch theme"></button>
     </header>
     <article>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="banner-night.png">
-        <img class="banner" width="2172" height="724" src="banner-day.png" alt="Shinobu Oshino reading by day and coding by night">
-      </picture>
+      <div class="cover">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="banner-night.png">
+          <img class="banner" width="2172" height="724" src="banner-day.png" alt="Shinobu Oshino reading by day and coding by night">
+        </picture>
+        <button type="button" id="theme" aria-label="Switch theme"></button>
+      </div>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="night.png">
         <img class="sticker" width="1254" height="1254" src="reading.png" alt="Shinobu Oshino thinking by day and typing by night">

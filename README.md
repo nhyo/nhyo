@@ -1,12 +1,5 @@
-<p align="right">
-  <a href="https://nhyo.github.io/nhyo/#gh-light-mode-only"><img src="moon.svg" width="36" height="36" alt="Open night view"></a><a href="https://nhyo.github.io/nhyo/#gh-dark-mode-only"><img src="sun.svg" width="36" height="36" alt="Open day view"></a>
-</p>
-
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-night.png">
-  <img src="banner-day.png" width="100%" alt="Shinobu Oshino reading by day and coding by night">
-</picture>
+  <a href="https://nhyo.github.io/nhyo/#gh-light-mode-only"><img src="day-view.svg" width="100%" alt="Shinobu Oshino reading by day. Open night view"></a><a href="https://nhyo.github.io/nhyo/#gh-dark-mode-only"><img src="night-view.svg" width="100%" alt="Shinobu Oshino coding at night. Open day view"></a>
 </p>
 
 <picture>
