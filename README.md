@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="https://nhyo.github.io/nhyo/#gh-light-mode-only"><img src="moon.svg" width="36" height="36" alt="Open night view"></a><a href="https://nhyo.github.io/nhyo/#gh-dark-mode-only"><img src="sun.svg" width="36" height="36" alt="Open day view"></a>
+</p>
+
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-night.png">
