@@ -16,9 +16,7 @@ I’m interested in **human–AI collaboration** and **machine learning**.
 
 How can people and AI work together more efficiently? What might a fundamentally different model architecture look like?
 
-Try both light and dark modes <a href="https://nhyo.github.io/nhyo/#gh-light-mode-only" aria-label="Try dark mode">here</a><a href="https://nhyo.github.io/nhyo/#gh-dark-mode-only" aria-label="Try light mode">here</a>.
-
-Feel free to leave me a public note in [GitHub Discussions](https://github.com/nhyo/nhyo/discussions).
+Feel free to leave me a public note in [GitHub Discussions](https://github.com/nhyo/nhyo/discussions). (Try switching themes!)
 
 ---
 

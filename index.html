@@ -8,7 +8,7 @@
   <script>
     const systemTheme = matchMedia('(prefers-color-scheme: dark)');
     function currentTheme() {
-      // GitHub displays the matching link. Open the opposite theme.
+      // Keep previously shared links working.
       if (['#gh-light-mode-only', '#night'].includes(location.hash)) return 'night';
       if (['#gh-dark-mode-only', '#day'].includes(location.hash)) return 'day';
       return systemTheme.matches ? 'night' : 'day';
@@ -39,8 +39,7 @@
 <h3>Hi, I’m nhyo.</h3>
 <p>I’m interested in <strong>human–AI collaboration</strong> and <strong>machine learning</strong>.</p>
 <p>How can people and AI work together more efficiently? What might a fundamentally different model architecture look like?</p>
-<p>Try both light and dark modes <a id="theme" href="#night" aria-label="Try dark mode">here</a>.</p>
-<p>Feel free to leave me a public note in <a href="https://github.com/nhyo/nhyo/discussions">GitHub Discussions</a>.</p>
+<p>Feel free to leave me a public note in <a href="https://github.com/nhyo/nhyo/discussions">GitHub Discussions</a>. (Try switching themes!)</p>
 <hr>
 <h4>Selected projects</h4>
 <p><strong>Getting around campus</strong><br>On snowy days, I’d happily walk a little farther to stay indoors. <a href="https://umn-campus-map.vercel.app/">UMN Campus Map</a> plans walking routes that favor Gopher Way tunnels and skyways.</p>
@@ -51,7 +50,6 @@
   </section>
 </main>
 <script>
-  const toggle = document.getElementById('theme');
   function renderTheme() {
     const theme = currentTheme();
     const night = theme === 'night';
@@ -59,8 +57,6 @@
     document.querySelectorAll('picture source').forEach(source => {
       source.media = night ? 'all' : 'not all';
     });
-    toggle.href = night ? '#day' : '#night';
-    toggle.setAttribute('aria-label', night ? 'Try light mode' : 'Try dark mode');
   }
   systemTheme.addEventListener('change', renderTheme);
   window.addEventListener('hashchange', renderTheme);
