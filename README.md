@@ -16,7 +16,9 @@ I’m interested in **human–AI collaboration** and **machine learning**.
 
 How can people and AI work together more efficiently? What might a fundamentally different model architecture look like?
 
-Feel free to leave me a public note in [GitHub Discussions](https://github.com/nhyo/nhyo/discussions). (Try switching themes!)
+Feel free to leave me a public note in [GitHub Discussions](https://github.com/nhyo/nhyo/discussions). 
+
+(Try switching themes!)
 
 ---
 
