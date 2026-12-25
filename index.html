@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nhyo</title>
+  <link rel="icon" href="avatar.jpg">
+  <script>
+    const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+    function currentTheme() {
+      // GitHub displays the matching link. Open the opposite theme.
+      if (['#gh-light-mode-only', '#night'].includes(location.hash)) return 'night';
+      if (['#gh-dark-mode-only', '#day'].includes(location.hash)) return 'day';
+      return systemTheme.matches ? 'night' : 'day';
+    }
+    document.documentElement.dataset.theme = currentTheme();
+  </script>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+<main>
+  <aside>
+    <a href="https://github.com/nhyo"><img src="avatar.jpg" alt="" width="256" height="256"><h1>nhyo</h1></a>
+  </aside>
+  <section>
+    <header>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M8 4 Q6 1 1 2 V13 Q6 12 8 14 Q10 12 15 13 V2 Q10 1 8 4 V14"/></svg>
+      <a href="https://github.com/nhyo">nhyo</a> / <a href="https://github.com/nhyo/nhyo">README.md</a>
+      <button type="button" id="theme" aria-label="Switch theme"></button>
+    </header>
+    <article>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="banner-night.png">
+        <img class="banner" width="2172" height="724" src="banner-day.png" alt="Shinobu Oshino reading by day and coding by night">
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="night.png">
+        <img class="sticker" width="1254" height="1254" src="reading.png" alt="Shinobu Oshino thinking by day and typing by night">
+      </picture>
+<h3>Hi, I’m nhyo.</h3>
+<p>I’m interested in <strong>human–AI collaboration</strong> and <strong>machine learning</strong>.</p>
+<p>How can people and AI work together more efficiently? What might a fundamentally different model architecture look like?</p>
+<p>Feel free to leave me a public note in <a href="https://github.com/nhyo/nhyo/discussions">GitHub Discussions</a>.</p>
+<hr>
+<h4>Selected projects</h4>
+<p><strong>Getting around campus</strong><br>On snowy days, I’d happily walk a little farther to stay indoors. <a href="https://umn-campus-map.vercel.app/">UMN Campus Map</a> plans walking routes that favor Gopher Way tunnels and skyways.</p>
+<p><a href="https://github.com/nhyo/umn-campus-map">Map component</a> · <a href="https://github.com/nhyo/campus-map-builder">Campus Map Builder</a></p>
+<p><strong>Finding an Arknights guide</strong><br><a href="https://github.com/nhyo/dsh-maa-coverocr">CoverOCR</a> reads character names from video thumbnails to help players find guides that fit their roster. Each match includes a source and a confidence level.</p>
+<p><strong>Automating Arknights</strong><br>“Run stage 1-7 twice, then stop.” <a href="https://github.com/nhyo/dsh-maa-cli">dsh-maa-cli</a> turns requests like this into a plan you can review before it runs and adjust along the way.</p>
+    </article>
+  </section>
+</main>
+<script>
+  const toggle = document.getElementById('theme');
+  function renderTheme() {
+    const theme = currentTheme();
+    const night = theme === 'night';
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('picture source').forEach(source => {
+      source.media = night ? 'all' : 'not all';
+    });
+    toggle.setAttribute('aria-label', night ? 'Switch to light mode' : 'Switch to dark mode');
+  }
+  toggle.addEventListener('click', () => {
+    history.replaceState(null, '', currentTheme() === 'night' ? '#day' : '#night');
+    renderTheme();
+  });
+  systemTheme.addEventListener('change', renderTheme);
+  window.addEventListener('hashchange', renderTheme);
+  renderTheme();
+</script>
+</body>
+</html>
