@@ -18,7 +18,7 @@ How can people and AI work together more efficiently? What might a fundamentally
 
 Feel free to leave me a public note in [GitHub Discussions](https://github.com/nhyo/nhyo/discussions). 
 
-(Try switching themes!)
+<a href="https://nhyo.github.io/nhyo/#gh-light-mode-only" aria-label="Try the night theme">(Try switching themes!)</a><a href="https://nhyo.github.io/nhyo/#gh-dark-mode-only" aria-label="Try the daylight theme">(Try switching themes!)</a>
 
 ---
 
