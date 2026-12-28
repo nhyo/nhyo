@@ -24,6 +24,12 @@ Feel free to leave me a public note in [GitHub Discussions](https://github.com/n
 
 #### Selected projects
 
+**Live coding without typos**  
+Write the code once. During the talk, each press of Enter types the next step into VS Code at a human pace. [Better Live Coding](https://github.com/nhyo/better-live-coding) also lets you skip, restart, or restore a step.
+
+**Keeping my own voice**  
+When AI polishes my writing, I still want it to sound like me. [Writing Lab](https://github.com/nhyo/writing-lab) keeps articles on my computer, checks each writing habit against the sentences it came from, and exports the ones I approve as a prompt for Codex. The interface is in Chinese.
+
 **Getting around campus**  
 On snowy days, I’d happily walk a little farther to stay indoors. [UMN Campus Map](https://umn-campus-map.vercel.app/) plans walking routes that favor Gopher Way tunnels and skyways.
 
